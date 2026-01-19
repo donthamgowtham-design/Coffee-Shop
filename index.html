@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Bliss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☕ Coffee Bliss</h1>
+        <p>Fresh coffee, fresh mood</p>
+    </header>
+
+    <nav>
+        <button onclick="filterMenu('all')">All</button>
+        <button onclick="filterMenu('coffee')">Coffee</button>
+        <button onclick="filterMenu('tea')">Tea</button>
+        <button onclick="filterMenu('snacks')">Snacks</button>
+    </nav>
+
+    <main>
+        <section id="menu" class="menu"></section>
+
+        <aside class="cart">
+            <h2>🛒 Cart</h2>
+            <ul id="cartItems"></ul>
+            <p class="total">Total: ₹<span id="totalPrice">0</span></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Coffee Bliss | Made with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
